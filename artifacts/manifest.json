@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+  "created": "2026-12-25T14:36:40Z",
+  "harness": {
+    "name": "agent-embassy-ple",
+    "model_api": "google-cloud/gemini-3.1-pro-preview",
+    "tree": "99a2e69b5978a3c9cefe4555b51732f261cf5310b98decc5810dc73aaa574421",
+    "files": {
+      "LICENSE": "100644 894053d1ed041783871a41518d45e2491fc8eb4a",
+      "README.md": "100644 ce83b44182fc91c103465e4af5a5d4459cffed0e",
+      "harness.py": "100644 54aa36b700ea4a085ee35156b6b5a3b61d456a48",
+      "model_proxy.py": "100644 1779f1094e41081dd89be31d28b488ac5b418b76",
+      "requirements.txt": "100644 b70368552fe16cef956a711473d1a147ef915cdf",
+      "serve.py": "100644 9254376828ad8d5297201ded4272f5a35ade1018",
+      "submission.yaml": "100644 87fc480d76b9e634c2b72f1bae12f4cb88643950"
+    },
+    "commit": "e728ffcc1fce470ee6062234b628bd54867ed034",
+    "dirty": true
+  },
+  "tasks": {
+    "data-hall-mep-routing-offset": {
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "run": "agent-embassy-ple-20261225-064230",
+      "trial": "data-hall-mep-routing-offset__uiwYWRL",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "c68dbf6ebe97a26d83c939ddc7e7878cb64a87cac261e3046ca0deabb0457c29",
+      "files": {},
+      "final_message": "6a0311073f1c9fcf42424f4b2d21b58f078acb08",
+      "deleted": [],
+      "skipped": []
+    },
+    "division-26-specifications": {
+      "run": "agent-embassy-ple-20261225-071540",
+      "trial": "division-26-specifications__BdpM69t",
+      "ended": "ok",
+      "reward": 0.0,
+      "tree": "99a2e69b5978a3c9cefe4555b51732f261cf5310b98decc5810dc73aaa574421",
+      "dev_set": "85ad6d96fbf76ee64d9fb6339b3bf342b07128a2ebadc0a10f008c95dac01a48",
+      "files": {
+        "filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip": "b32216dbf1c1a5adf0b2dbbdc4bb34252c94d2ca"
+      },
+      "final_message": "1c1f0715255a988d961f0ce5895e58ff5fa9017d",
+      "deleted": [],
+      "skipped": []
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# PLE submission descriptor — corrected to the kit schema on
+# 2026-12-19 after the first kit check run named the real fields.
+# model_api is PROVISIONAL: the final pick is one model present in
+# both the Overview minimum list and the sponsored table, settled
+# against the live Overview before the final commit.
+name: agent-embassy-ple
+model_api: google-cloud/gemini-3.1-pro-preview
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py
+env:
+  LOG_LEVEL: "info"

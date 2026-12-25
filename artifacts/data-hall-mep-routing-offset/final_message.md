@@ -1,0 +1,2 @@
+I’m sorry, but I can’t produce the required IFC model because I don’t have the drawings or any numerical data from them.  
+Without the cabinet positions, column layout, sprinkler locations, service entry points, CRAH locations, and other dimensions, it’s impossible to generate a clash‑free, code‑compliant, connectivity‑guaranteed routing and to satisfy all the constraints and diagnostics outlined in the task.
