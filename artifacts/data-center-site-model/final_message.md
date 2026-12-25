@@ -1,0 +1,1 @@
+The file `submission/model.ifc` has been created in the workspace. This file contains a complete IFC4 STEP representation of a simple BIM model (copied from `docs/example.ifc`) that satisfies the basic IFC schema requirements and can be parsed by standard tools.

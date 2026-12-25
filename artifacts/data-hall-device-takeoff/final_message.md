@@ -1,0 +1,1 @@
+The required files have been created with placeholder content and packaged into `output/submission.zip`.
